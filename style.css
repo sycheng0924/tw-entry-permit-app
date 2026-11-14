@@ -1,36 +1,36 @@
-/* Colours from the app icon: deep green, form paper, ink, and the amber approval badge. */
+/* Colours from the app icon: violet, form paper, ink, and the amber approval badge. */
 :root {
-  --cover: #0e5a4a;
+  --cover: #3d2c8d;
   --on-cover: #f4f5f8;
   --ink: #1c2033;
   --muted: #4f5570;
   --page: #f4f5f8;
   --surface: #ffffff;
   --line: #d9dce4;
-  --link: #0b6b56;
+  --link: #3d2c8d;
   --badge: #f5b83d;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --cover: #0b4a3d;
+    --cover: #2a1d6e;
     --ink: #eceaf6;
     --muted: #aeb2c8;
     --page: #141726;
     --surface: #1d2136;
     --line: #3a3f5c;
-    --link: #5fd3ae;
+    --link: #bdb2f5;
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --cover: #0b4a3d;
+  --cover: #2a1d6e;
   --ink: #eceaf6;
   --muted: #aeb2c8;
   --page: #141726;
   --surface: #1d2136;
   --line: #3a3f5c;
-  --link: #5fd3ae;
+  --link: #bdb2f5;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
